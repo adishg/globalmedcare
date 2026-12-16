@@ -74,7 +74,7 @@ function App() {
     </main>
     <footer className="footer"><div className="footer-main"><a className="brand footer-brand" href="#home"><span className="brand-mark"><PlusMark/></span><span>GLOBAL <b>MED CARE</b><small>YOUR CARE JOURNEY, COORDINATED</small></span></a><p>Helping international patients navigate enquiries and coordinate care journeys in India.</p><div className="footer-links"><a href="#treatments">Treatments</a><a href="#process">How it works</a><a href="#contact">Contact</a><a href="/privacy.html">Privacy notice</a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Global Med Care. All rights reserved.</span><span>Medical facilitation · India</span></div></footer>
     <a
-  href="https://wa.me/91XXXXXXXXXX?text=Hello%20Global%20Med%20Care,%20I%20would%20like%20to%20know%20more."
+  href="https://wa.me/919055451499?text=Hello%20Global%20Med%20Care,%20I%20would%20like%20to%20know%20more."
   className="whatsapp-float"
   target="_blank"
   rel="noopener noreferrer"
