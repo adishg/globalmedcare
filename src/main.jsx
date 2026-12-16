@@ -34,7 +34,7 @@ function App() {
   };
   const closeMenu = () => setMenuOpen(false);
   return <>
-    <div className="topline"><span>International patient assistance        +91-9055451499</span><span className="top-right"><Globe2 size={14}/> Supporting enquiries from around the world</span></div>
+    <div className="topline"><span>International patient assistance  |  +91-9055451499</span><span className="top-right"><Globe2 size={14}/> Supporting enquiries from around the world</span></div>
     <header className="header">
       <a className="brand" href="#home" onClick={closeMenu}><span className="brand-mark"><PlusMark/></span><span>GLOBAL <b>MED CARE</b><small>YOUR CARE JOURNEY, COORDINATED</small></span></a>
       <button className="mobile-toggle" onClick={() => setMenuOpen(!menuOpen)} aria-label="Toggle navigation">{menuOpen ? <X/> : <Menu/>}</button>
