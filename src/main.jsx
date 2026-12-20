@@ -41,6 +41,7 @@ function App() {
       <nav className={menuOpen ? 'nav open' : 'nav'}>
         <a href="#treatments" onClick={closeMenu}>Treatments</a><a href="#why-india" onClick={closeMenu}>Why India</a><a href="#process" onClick={closeMenu}>How it works</a><a href="#support" onClick={closeMenu}>Patient support</a>
         <a className="nav-cta" href="#contact" onClick={closeMenu}>Free enquiry <ArrowUpRight size={16}/></a>
+        <a href="/facilitator.html" onClick={closeMenu}>Become a Facilitator</a>
       </nav>
     </header>
     <main>
@@ -72,7 +73,10 @@ function App() {
       </section>
       <section className="disclaimer"><ShieldCheck/><p><b>Important:</b> Global Med Care is a medical tourism facilitation and coordination service, not a hospital, clinic or medical provider. We do not diagnose conditions, prescribe treatment or guarantee outcomes. All clinical assessments, treatment decisions, costs, risks and follow-up arrangements must be confirmed directly with the treating healthcare provider. For medical emergencies, contact local emergency services.</p></section>
     </main>
-    <footer className="footer"><div className="footer-main"><a className="brand footer-brand" href="#home"><span className="brand-mark"><PlusMark/></span><span>GLOBAL <b>MED CARE</b><small>YOUR CARE JOURNEY, COORDINATED</small></span></a><p>Helping international patients navigate enquiries and coordinate care journeys in India.</p> <p><b>Office Address:</b>31/3,Channi Himmat,Jammu,Jammu & Kashmir ,India, Pin 180015</p><p><b>Call / WatsApp:</b> +91-9055451499</p><p><b>Email:</b> care@globalmedcare.in</p><div className="footer-links"><a href="#treatments">Treatments</a><a href="#process">How it works</a><a href="#contact">Contact</a><a href="/privacy.html">Privacy notice</a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Global Med Care. All rights reserved.</span><span>Medical facilitation · India</span></div></footer>
+    <footer className="footer">
+      <div className="footer-main"><a className="brand footer-brand" href="#home"><span className="brand-mark"><PlusMark/></span><span>GLOBAL <b>MED CARE</b><small>YOUR CARE JOURNEY, COORDINATED</small></span></a><p>Helping international patients navigate enquiries and coordinate care journeys in India.</p> <p><b>Office Address:</b>31/3,Channi Himmat,Jammu,Jammu & Kashmir ,India, Pin 180015</p><p><b>Call / WatsApp:</b> +91-9055451499</p><p><b>Email:</b> care@globalmedcare.in</p><div className="footer-links"><a href="#treatments">Treatments</a><a href="#process">How it works</a><a href="#contact">Contact</a><a href="/privacy.html">Privacy notice</a></div></div><div className="footer-bottom"><span>© {new Date().getFullYear()} Global Med Care. All rights reserved.</span><span>Medical facilitation · India</span></div>
+      <a href="/facilitator.html">Become a Facilitator</a>
+      </footer>
     <a
   href="https://wa.me/919055451499?text=Hello%20Global%20Med%20Care,%20I%20would%20like%20to%20know%20more."
   className="whatsapp-float"
